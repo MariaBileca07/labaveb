@@ -1,0 +1,165 @@
+header h1 {
+    color: #d81b60 !important;   /* Яскравий рожевий, але не темний */
+    font-weight: 800;
+    font-size: 2.8rem;
+    margin: 0;
+    text-shadow: 1px 1px 2px rgba(216, 27, 96, 0.2);
+}
+
+body {
+    background: linear-gradient(135deg, #fff1f8, #ffeef8);
+    color: #2e1a3d;
+    font-family: 'Segoe UI', sans-serif;
+    min-height: 100vh;
+}
+
+.accordion {
+    max-width: 1000px;
+    margin: 2.5rem auto;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 8px 25px rgba(255, 105, 180, 0.2);
+}
+
+.accordion-button {
+    background: linear-gradient(135deg, #ff69b4, #ff8fab) !important;
+    color: white !important;
+    font-weight: 700;
+    font-size: 1.1rem;
+    border-radius: 16px !important;
+    padding: 1rem 1.5rem !important;
+    box-shadow: 0 4px 10px rgba(255, 105, 180, 0.3);
+}
+
+.accordion-button:not(.collapsed) {
+    background: linear-gradient(135deg, #ff1493, #ff69b4) !important;
+    box-shadow: inset 0 2px 8px rgba(0,0,0,0.1);
+
+}
+
+.accordion-body {
+    background: #fff5fa;
+    color: #4a1a3d;
+    padding: 1.5rem;
+    border-top: 1px dashed #ffb6c1;
+         height: 200px;
+}
+
+.navbar {
+    background: white !important;
+    border-radius: 20px;
+    margin: 1.8rem 0;
+    padding: 0.8rem 1.2rem;
+    box-shadow: 0 6px 20px rgba(255, 105, 180, 0.18);
+}
+
+.navbar-brand {
+    color: #ff1493 !important;
+    font-weight: 800;
+    font-size: 1.5rem;
+    text-shadow: 1px 1px 2px rgba(255, 20, 147, 0.2);
+}
+
+.nav-link {
+    color: #555 !important;
+    font-weight: 600;
+    padding: 0.7rem 1.3rem !important;
+    border-radius: 12px;
+    transition: all 0.3s ease;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    background: #ff69b4 !important;
+    color: white !important;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(255, 105, 180, 0.3);
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, #ff69b4, #ff1493) !important;
+    border: none !important;
+    border-radius: 14px;
+    font-weight: 700;
+    padding: 0.9rem 2rem;
+    box-shadow: 0 4px 12px rgba(255, 105, 180, 0.3);
+    transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+    background: linear-gradient(135deg, #ff1493, #ff8fab) !important;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(255, 20, 147, 0.4);
+}
+
+.card {
+    border: none;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 6px 18px rgba(255, 105, 180, 0.15);
+    transition: all 0.4s ease;
+}
+
+.card:hover {
+    transform: translateY(-12px) scale(1.02);
+    box-shadow: 0 16px 35px rgba(255, 105, 180, 0.25);
+}
+
+.card-img-top {
+    height: 180px;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+.card:hover .card-img-top {
+    transform: scale(1.08);
+}
+
+.card-title {
+    color: #ff1493;
+    font-weight: 700;
+}
+
+.section-title {
+    color: #c2185b;
+    text-align: center;
+    margin: 3.5rem 0 2rem;
+    font-weight: 800;
+    font-size: 1.9rem;
+    position: relative;
+}
+
+.section-title::after {
+    content: '';
+    display: block;
+    width: 80px;
+    height: 4px;
+    background: linear-gradient(90deg, #ff69b4, #ff1493);
+    margin: 0.8rem auto 0;
+    border-radius: 2px;
+}
+
+/* Адаптивність */
+@media (max-width: 768px) {
+    .accordion { 
+        max-width: 100%; 
+        margin: 1.5rem 1rem; 
+        border-radius: 14px; 
+    }
+    .navbar { 
+        margin: 1rem; 
+        border-radius: 16px; 
+    }
+    .section-title { 
+        font-size: 1.6rem; 
+    }
+}
+.text-pink {
+  color: #ff1493;
+}
+
+.text-pink:hover {
+  color: #c2185b;
+  transform: scale(1.1);
+  transition: all 0.3s ease;
+}
